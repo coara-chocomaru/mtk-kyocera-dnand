@@ -6,7 +6,7 @@
 
 パッチ済みの `dnand.img` をダウンロードして端末に書き込めれば、**Factory Mode** と **META Mode** に入れるようになります。
 
-- [パッチ済み dnand.img](./dnand.img)
+- [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
 
 ## DNAND
 
