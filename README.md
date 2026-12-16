@@ -9,8 +9,9 @@
 [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
 - meta or factoryがオススメです。
 
+# パッチ済みdnad
 
-パッチ済みの `dnand.img` をダウンロードして端末に書き込めれば、**Factory Mode** と **META Mode** に入れるようになります。
+パッチ済みの `dnand.img` をダウンロードして端末にfastbootか脆弱性などで書き込むことが出来れば、**Factory Mode** と **META Mode** に入れるようになります。
 
 - [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
 
