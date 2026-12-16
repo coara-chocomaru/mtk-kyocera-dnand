@@ -23,7 +23,7 @@
 
 ## DNAND
 
-詳しくは [dnand.md](./dnand.md) を参照してください。
+詳しくは [DNAND.md](./DNAND.md) を参照してください。
 
 ## para
 
