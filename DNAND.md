@@ -10,4 +10,4 @@ DNAND page size: `0x200` byte
 | `kcforcemetaflag` | `1` | `0x40` | `15` (`0x0F`) | `0x240` |
 
 `kcforcefactoryflag` と `kcforcemetaflag` は、どちらも絶対 byte offset `0x240` を使用します。
-- kcforcemetaflagはあんまり意味は無いので基本的にはそれ以外の3個が有用になります。
+- kcforcemetaflagはあんまり意味は無いので基本的にはそれ以外の3個が役に立ちます。
