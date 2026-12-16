@@ -11,8 +11,14 @@ reboot_meta_flag=meta
 | paraサイズ | 512 KiB |
 | ENV Area 0 | `0x20000` ～ `0x23FFF` |
 | ENV Area 1 | `0x24000` ～ `0x27FFF` |
+-　もしも追加するなら下記
+| 追加位置-Area 0内 | `0x20028` |
 
 LKは基本的にArea 0とArea 1を両方検査して読み込みます。
+
+## チェックサム
+
+- ENV Area 0のデータ領域を1バイトずつ加算する方式でlkは確認しています。
 
 ## META起動のpara経路について
 
