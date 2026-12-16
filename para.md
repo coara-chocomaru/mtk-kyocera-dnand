@@ -23,9 +23,9 @@ paraからmetaに移行する際もdnandの値が必要なので……
 
 | 項目 | 値 |
 |---|---|
-| キー | `kcfactorymodeflag` |
-| DNAND相対offset | `0x220` |
-| 長さ | 17 bytes |
-| 必要な値 | `kcfactorymodeflag` |
+| キー | `kcforcemetaflag` |
+| DNAND相対offset | `0x240` |
+| 長さ | 15 bytes |
+| 必要な値 | `kcforcemetaflag` |
 
 条件を満たしてMETA要求が処理されると、要求は一回限りの設定として消費され、`reboot_meta_flag` は `0` に戻されます。
