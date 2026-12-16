@@ -1,7 +1,5 @@
 # DNAND Flags
 
-DNAND page size: `0x200` byte
-
 | Flag | Page | Page内 offset | 比較長 | 絶対 byte offset |
 |---|---:|---:|---:|---:|
 | `kcfactoryflag` | `1` | `0x00` | `13` (`0x0D`) | `0x200` |
