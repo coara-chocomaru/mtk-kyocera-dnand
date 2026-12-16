@@ -35,4 +35,4 @@ paraからmetaに移行する際もdnandの値が必要なので……
 | 長さ | 15 bytes |
 | 必要な値 | `kcforcemetaflag` |
 
-条件を満たしてMETA要求が処理されると、要求は一回限りの設定として消費され、`reboot_meta_flag` は `0` に戻されます。
+条件を満たしてMETA要求が処理されると、要求は一回限りの設定として使用され、`reboot_meta_flag` はクリアされます。
