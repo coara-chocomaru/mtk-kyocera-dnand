@@ -10,4 +10,4 @@
 
 - ※bsideはmetaやfactory封印フラグです。(デフォルトはこれが有効です)
 - `kcforcefactoryflag` と `kcforcemetaflag` は、どちらも絶対 `0x240` を使用します。
-- kcforcemetaflagはあんまり意味は無いので基本的にはそれ以外の3個が役に立ちます。
+- kcforcemetaflagとbsideはあまり意味は無いので基本的にはそれ以外の3個が役に立ちます。
