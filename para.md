@@ -1,5 +1,5 @@
 # paraについて
-
+- paraからの経路には以下の値が使われます。
 ```ini
 reboot_meta_flag=meta
 ```
@@ -18,7 +18,8 @@ LKは基本的にArea 0とArea 1を両方検査して読み込みます。
 
 `reboot_meta_flag=meta` だけではMETA modeへは移行できません
 
-paraからmetaに移行する際もdnandの値が必要です。
+paraからmetaに移行する際もdnandの値が必要なので……
+結果的に無意味()
 
 | 項目 | 値 |
 |---|---|
