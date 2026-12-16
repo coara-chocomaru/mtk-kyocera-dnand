@@ -9,6 +9,12 @@
 [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
 - meta or factoryがオススメです。
 
+
+# META用簡易tool
+[MTK META FileOperation Tool](https://github.com/coara-chocomaru/mtk-fileoperation-tool).
+- factory modeでadbが使えない場合はこのtoolでfs pullなどでdumpしてみてください。
+
+
 # パッチ済みdnad
 
 パッチ済みの `dnand.img` をダウンロードして端末にfastbootか脆弱性などで書き込むことが出来れば、**Factory Mode** と **META Mode** に入れるようになります。
