@@ -13,12 +13,6 @@
 - kcforcemetaflagとbsideはあまり意味は無いので基本的にはそれ以外の3個が役に立ちます。
 
 # 未アンロックでのDNANDの書き込み手順
-- [chkcode.md](./chkcode.md)
-- chkcodeを焼いてからfastboot reboot bootloader
-- fastboot flash dnand ファイル名 で書き込めます。
-- [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
-- パッチ済みdnandを書き込んだら以下のtoolでFACTORY modeに移行することが可能です。
-- [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
-- kyocera-factoryは基本的に以下の状態です
-- adb root使用可能
-- selinux無効状態
+- [chkcode.md](./chkcode.md)を読んで理解
+- 次に、下記を読んで試して下さい。
+- [Tutorial.md](./Tutorial.md)
