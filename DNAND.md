@@ -19,7 +19,6 @@
 - [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
 - パッチ済みdnandを書き込んだら以下のtoolでFACTORY modeに移行することが可能です。
 - [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
-
-# kyocera-factory
+- kyocera-factoryは基本的に以下の状態です
 - adb root使用可能
 - selinux無効状態
