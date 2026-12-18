@@ -4,6 +4,9 @@
 
 [mode.md](./mode.md) 
 
+# chkcodeについて簡易的な説明
+[chkcode.md](./chkcode.md) 
+
 # 一般的なmtkのmode切り替え用tool
 
 [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
