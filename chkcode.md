@@ -1,4 +1,4 @@
-# chkcode
+# chkcodeについて
 
 ## 概要
 
@@ -18,9 +18,8 @@ fastboot flash chkcode <ファイル名>
 ```
 
 ## chkcode イメージ
-
--   **パッチ済み `chkcode.img`**：`./chkcode.img`
--   **オリジナル `chkcode.img`**：リンク未設定
+- [パッチ済み chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/chkcode.img)
+- [オリジナル chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/orig_chkcode.img)
 
 ## 注意事項
 
