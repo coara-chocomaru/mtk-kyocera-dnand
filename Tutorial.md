@@ -1,5 +1,16 @@
 # chkcode → DNAND → FACTORY mode
 
+## chkcode イメージ
+- [パッチ済み chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/chkcode.img)
+- [オリジナル chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/orig_chkcode.img)
+
+# dnandイメージ
+- [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
+
+# tool
+- [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
+
+
 1.  **パッチ済み chkcode を書き込む**
 
     ``` bash
@@ -30,10 +41,4 @@
 
     ``` bash
     python3 mtk_preloader_modes.py --mode factory
-    ```
-
-6.  **接続を確認する**
-
-    ``` bash
-    adb devices
     ```
