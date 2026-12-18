@@ -1,44 +1,53 @@
 # chkcode → DNAND → FACTORY mode
 
-## chkcode イメージ
-- [パッチ済み chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/chkcode.img)
-- [オリジナル chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/orig_chkcode.img)
+## 使用するイメージ
 
-# dnandイメージ
-- [パッチ済み dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
+### chkcode イメージ
 
-# tool
-- [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
+-   [パッチ済み
+    chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/chkcode.img)
+-   [オリジナル
+    chkcode.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/orig_chkcode.img)
 
+### DNAND イメージ
 
-1.  **パッチ済み chkcode を書き込む**
+-   [パッチ済み
+    dnand.img](https://github.com/coara-chocomaru/mtk-kyocera-dnand/raw/refs/heads/main/dnand.img)
 
-    ``` bash
-    fastboot flash chkcode chkcode.img
-    ```
+## 使用するツール
 
-2.  **Bootloader を再起動する**
+-   [mtk_preloader_modes.py](https://github.com/coara-chocomaru/mtk-preloader-mode)
 
-    ``` bash
-    fastboot reboot bootloader
-    ```
+## 実行手順
 
-3.  **DNAND を書き込む**
+### 1. パッチ済み chkcode を書き込む
 
-    ``` bash
-    fastboot flash dnand dnand.img
-    ```
+``` bash
+fastboot flash chkcode chkcode.img
+```
 
-4.  **オリジナル chkcode に戻す**
+### 2. Bootloader を再起動する
 
-    ``` bash
-    fastboot flash chkcode orig_chkcode.img
-    ```
+``` bash
+fastboot reboot bootloader
+```
 
-5.  **FACTORY mode に切り替える**
+### 3. DNAND を書き込む
 
-    端末の電源を完全に切り、Preloader 接続待ちの状態で実行します。
+``` bash
+fastboot flash dnand dnand.img
+```
 
-    ``` bash
-    python3 mtk_preloader_modes.py --mode factory
-    ```
+### 4. オリジナル chkcode に戻す
+
+``` bash
+fastboot flash chkcode orig_chkcode.img
+```
+
+### 5. FACTORY mode に切り替える
+
+端末の電源を完全に切り、Preloader 接続待ちの状態で実行します。
+
+``` bash
+python3 mtk_preloader_modes.py --mode factory
+```
