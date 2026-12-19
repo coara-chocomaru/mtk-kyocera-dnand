@@ -33,7 +33,8 @@ fastboot reboot bootloader
 
 ```
 端末の仕様に合ったファイルを使用します
-ro.frp.pstを確認してからconifgかfrpを確認してから
+getpropなどで
+ro.frp.pstを確認してからconifgかfrpを確認
 fastboot flash frpまたはconfigにflashします。
 ```
 
